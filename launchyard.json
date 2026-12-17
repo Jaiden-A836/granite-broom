@@ -1,0 +1,74 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Granite Broom",
+    "slug": "granite-broom",
+    "genre": "utility",
+    "seed": 589157603,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "core": {
+        "slot": "core",
+        "id": "log_scanner",
+        "name": "Log Scanner",
+        "desc": "Parse files for ERROR and WARN lines"
+      },
+      "pipeline": {
+        "slot": "pipeline",
+        "id": "report_export",
+        "name": "JSON Report Exporter",
+        "desc": "Emit structured execution summaries"
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "amber_ops",
+        "name": "Amber Ops",
+        "desc": "Amber on warm black",
+        "extra": {
+          "accent": "#FBBF24",
+          "bg": "#1C1917",
+          "danger": "#F87171",
+          "text": "#F5F0E6"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -9,
+      "name_max": 47,
+      "notes_limit": 20,
+      "poll_ticks": 4,
+      "tone_shift": 2
+    },
+    "description": "Granite Broom is a small tool built in Rust for one job: Log Scanner. Results go through JSON Report Exporter, and nothing on disk changes until you tick the box or pass --apply. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "e89c41581f06447ebe3f1cc4f21ba1ecdcb256bd092c80496bd4ebc64c943842",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
